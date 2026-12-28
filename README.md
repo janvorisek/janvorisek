@@ -1,7 +1,5 @@
 <a href="https://elementarium.app">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg">
-    <source media="(max-width: 600px)" srcset="assets/hero-phone-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <img src="assets/hero-light.svg" width="100%" alt="Elementarium. One million degrees of freedom, in a browser tab. A cooling tower vibrating in its first mode.">
   </picture>
@@ -15,8 +13,6 @@ I'm Jan. I build **[Elementarium](https://elementarium.app)**, structural analys
 
 <a href="https://studio.elementarium.app/example/demo-overpass">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/race-phone-dark.svg">
-    <source media="(max-width: 600px)" srcset="assets/race-phone-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/race-dark.svg">
     <img src="assets/race-light.svg" width="100%" alt="Solve times in real time. Concrete floor, 337 DoF: 10 ms. Lattice tower, 498 DoF: 13 ms. Steel hall, 2,353 DoF: 45 ms. Road overpass, 92,073 DoF: 1.5 s. Building with 664 plates and 1.1 million DoF: 10 s, down from 3 minutes one version ago.">
   </picture>
@@ -47,8 +43,6 @@ Every utilization comes with its clause, and the report writes the check out by 
 
 <a href="https://elementarium.app">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/theory-phone-dark.svg">
-    <source media="(max-width: 600px)" srcset="assets/theory-phone-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/theory-dark.svg">
     <img src="assets/theory-light.svg" width="100%" alt="Results against theory. I-beam in torsion: 75.6 mrad, Vlasov theory 75.6. Cylinder buckling: 0.998 of the classical load. Scordelis-Lo roof: 0.3014, published 0.3024.">
   </picture>
