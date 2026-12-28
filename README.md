@@ -1,29 +1,53 @@
 <a href="https://elementarium.app">
-  <img src="assets/elementarium-banner.svg" alt="Elementarium: structural analysis that opens like a web page" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="Elementarium. One million degrees of freedom, in a browser tab. A cooling tower vibrating in its first mode.">
+  </picture>
 </a>
 
-### Hi, I'm Jan 👋
+I'm Jan. I build **[Elementarium](https://elementarium.app)**, structural analysis and steel design that runs in the browser. Its finite element engine is my C++, compiled to WebAssembly: curved shells, beams that warp, direct and multigrid solvers. The model is solved on your own machine, not on a server.
 
-I'm the founder of **[Elementarium](https://elementarium.app)**, which does structural analysis and design entirely in the browser. I write the finite element core in C++ and compile it to WebAssembly, so a 90,000-DoF bridge solves in seconds on your own machine. There's nothing to install and no licence server.
+**[Open a solved steel building](https://studio.elementarium.app/example/demo-hall)** or **[the 92,073 DoF bridge](https://studio.elementarium.app/example/demo-overpass)** and press Solve. No account, nothing to install.
 
-<table>
-  <tr>
-    <td align="center" width="25%"><a href="https://elementarium.app"><img src="assets/steel-hall.webp" alt="Steel hall"/></a><br/><sub><b>Steel hall</b><br/>372 DoF · 57 ms</sub></td>
-    <td align="center" width="25%"><a href="https://elementarium.app"><img src="assets/concrete-floor.webp" alt="Concrete floor"/></a><br/><sub><b>Concrete floor</b><br/>294 DoF · 49 ms</sub></td>
-    <td align="center" width="25%"><a href="https://elementarium.app"><img src="assets/lattice-tower.webp" alt="Lattice tower"/></a><br/><sub><b>Lattice tower</b><br/>498 DoF · 72 ms</sub></td>
-    <td align="center" width="25%"><a href="https://elementarium.app"><img src="assets/road-overpass.webp" alt="Road overpass"/></a><br/><sub><b>Road overpass</b><br/>91,302 DoF · 6.6 s</sub></td>
-  </tr>
-</table>
+<br>
 
-- **Model:** frames, slabs, walls and shells. The shell elements carry a true drilling DoF.
-- **Analyse:** linear static, modal, buckling (α<sub>cr</sub>) and second-order with EN 1993-1-1 imperfections.
-- **Design:** steel checks to EN 1993 and AISC 360. Every utilisation shows the clause it comes from.
-- **Engine:** a multithreaded C++ solver running as WebAssembly, on desktop, tablet or phone.
+<a href="https://studio.elementarium.app/example/demo-overpass">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/race-dark.svg">
+    <img src="assets/race-light.svg" width="100%" alt="Solve times in real time. Concrete floor, 337 DoF: 10 ms. Lattice tower, 498 DoF: 13 ms. Steel hall, 2,353 DoF: 45 ms. Road overpass, 92,073 DoF: 1.5 s. Building with 664 plates and 1.1 million DoF: 10 s, down from 3 minutes one version ago.">
+  </picture>
+</a>
 
-<p>
-  <a href="https://elementarium.app"><img src="https://img.shields.io/badge/Try_Elementarium-free-2563eb?style=for-the-badge" alt="Try Elementarium free"/></a>
-</p>
+<br>
 
-#### Open source
+## From model to report
 
-**[edubeam](https://github.com/janvorisek/edubeam)** ![stars](https://img.shields.io/github/stars/janvorisek/edubeam?style=social) is a 2D beam and truss solver for students and teachers, with moment, shear and deflection diagrams in 18 languages. Try it at [edubeam.app](https://edubeam.app).
+<a href="https://studio.elementarium.app/example/demo-hall"><img src="assets/design-checks.webp" width="100%" alt="The Elementarium editor with a steel hall: loads on the left, utilization of every member on the right, and the table of design checks with the governing clause."></a>
+
+- **Model** frames, slabs, walls and shells together. Draw them, start from one of 36 templates, or import IFC, SAF and DXF.
+- **Analyze** static, modal, buckling and second-order, with imperfections to EN 1993-1-1.
+- **Check steel** to EN 1993 or AISC 360, with 37 national annexes. Fire, cold-formed and stainless steel are included.
+- **Work with AI.** Connect Claude, ChatGPT or any app that speaks MCP, and it builds, solves and checks in your open project.
+- **Work anywhere.** Computer, tablet or phone. Edits made offline merge when you reconnect.
+
+Every utilization comes with its clause, and the report writes the check out by hand:
+
+<a href="https://elementarium.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/report-dark.webp">
+    <img src="assets/report-light.webp" width="100%" alt="Part of a calculation report: the elastic critical moment and slenderness of a beam, with the formula, the values put in, and the EN 1993-1-1 clause.">
+  </picture>
+</a>
+
+<br>
+
+<a href="https://elementarium.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/theory-dark.svg">
+    <img src="assets/theory-light.svg" width="100%" alt="Results against theory. I-beam in torsion: 75.6 mrad, Vlasov theory 75.6. Cylinder buckling: 0.998 of the classical load. Scordelis-Lo roof: 0.3014, published 0.3024.">
+  </picture>
+</a>
+
+**[Start free at elementarium.app](https://elementarium.app)**, up to 1,000 DoF. Students get 5,000.
+
+I also make [edubeam](https://github.com/janvorisek/edubeam), a free, open-source beam and truss solver for students.
